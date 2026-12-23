@@ -13,8 +13,8 @@ export const PROJECT_FILTERS = [
   { id: 'cv', label: 'AI & Computer Vision' },
   { id: 'genai', label: 'Generative AI & AI Engineering' },
   { id: 'ml', label: 'Machine Learning & Data Science' },
-  { id: 'flutter', label: 'Flutter & Mobile Development' },
-  { id: 'web', label: 'Web & WordPress Development' },
+  { id: 'flutter', label: 'Mobile App Development' },
+  { id: 'web', label: 'Web Development' },
 ];
 
 export const PROJECTS = [
@@ -130,34 +130,34 @@ export const PROJECTS = [
   //     evaluation: 'Successfully enabled local AI-powered food calorie estimation on iOS.',
   //   },
   // },
-  {
-    id: 'enterprise-rag-agents',
-    title: 'Enterprise AI Agents & Context-Aware RAG',
-    category: 'genai',
-    categoryLabel: 'GENERATIVE AI',
-    place: 'Artistic Milliners',
-    placeType: 'employer',
-    metric: 'Oracle Fusion ERP',
-    featured: false,
-    visualType: 'rag',
-    description:
-      'Developed AI agents within Oracle Fusion ERP and AI Agent Studio to automate enterprise workflows, alongside a custom RAG-based chatbot (FastAPI + React) and predictive analytics pipelines.',
-    tags: ['Oracle AI Agent Studio', 'RAG', 'FastAPI', 'React', 'VectorDB'],
-    details: {
-      overview:
-        'End-to-end enterprise AI automation and context-aware retrieval-augmented generation solutions at Artistic Milliners.',
-      problemStatement:
-        'Enterprise ERP workflows and internal knowledge retrieval involve manual bottlenecks across cross-functional business operations.',
-      dataset: 'Enterprise operational data and internal knowledge bases.',
-      methodology:
-        'Collaborated with business stakeholders to identify automation opportunities, build predictive analytics pipelines, and deploy RAG indexing.',
-      architecture:
-        'Oracle Fusion Cloud & AI Agent Studio workflows paired with a FastAPI backend, VectorDB retrieval layer, and React frontend.',
-      implementation:
-        'Delivered end-to-end AI solutions from data processing and ERP integration to production deployment.',
-      evaluation: 'Deployed in enterprise workflows to streamline operations and support data-driven decisions.',
-    },
-  },
+  // {
+  //   id: 'enterprise-rag-agents',
+  //   title: 'Enterprise AI Agents & Context-Aware RAG',
+  //   category: 'genai',
+  //   categoryLabel: 'GENERATIVE AI',
+  //   place: 'Artistic Milliners',
+  //   placeType: 'employer',
+  //   metric: 'Oracle Fusion ERP',
+  //   featured: false,
+  //   visualType: 'rag',
+  //   description:
+  //     'Developed AI agents within Oracle Fusion ERP and AI Agent Studio to automate enterprise workflows, alongside a custom RAG-based chatbot (FastAPI + React) and predictive analytics pipelines.',
+  //   tags: ['Oracle AI Agent Studio', 'RAG', 'FastAPI', 'React', 'VectorDB'],
+  //   details: {
+  //     overview:
+  //       'End-to-end enterprise AI automation and context-aware retrieval-augmented generation solutions at Artistic Milliners.',
+  //     problemStatement:
+  //       'Enterprise ERP workflows and internal knowledge retrieval involve manual bottlenecks across cross-functional business operations.',
+  //     dataset: 'Enterprise operational data and internal knowledge bases.',
+  //     methodology:
+  //       'Collaborated with business stakeholders to identify automation opportunities, build predictive analytics pipelines, and deploy RAG indexing.',
+  //     architecture:
+  //       'Oracle Fusion Cloud & AI Agent Studio workflows paired with a FastAPI backend, VectorDB retrieval layer, and React frontend.',
+  //     implementation:
+  //       'Delivered end-to-end AI solutions from data processing and ERP integration to production deployment.',
+  //     evaluation: 'Deployed in enterprise workflows to streamline operations and support data-driven decisions.',
+  //   },
+  // },
   {
     id: 'heart-disease-prediction',
     title: 'Heart Disease Prediction',
@@ -209,38 +209,39 @@ export const PROJECTS = [
       githubUrl: 'https://github.com/MuhammadAqib1232',
     },
   },
-  {
-    id: 'handwritten-digit-rnn',
-    title: 'Handwritten Digit Recognition',
-    category: 'ml',
-    categoryLabel: 'ML & DATA SCIENCE',
-    place: 'Academic Project',
-    placeType: 'academic',
-    metric: 'MNIST Dataset',
-    featured: false,
-    description:
-      'Designed and developed a custom Recurrent Neural Network (RNN) trained on the MNIST dataset using gradient descent and backpropagation to classify handwritten digits.',
-    tags: ['RNN', 'Deep Learning', 'MNIST', 'Backpropagation'],
-    details: {
-      overview: 'Custom sequence/neural classification model built to study weight optimization and loss minimization.',
-      problemStatement: 'Accurate handwritten digit classification while understanding low-level gradient descent and backpropagation mechanics.',
-      dataset: 'MNIST handwritten digits dataset.',
-      methodology: 'Trained and tested custom RNN architecture applying gradient descent and backpropagation for weight and bias updates.',
-      architecture: 'Custom Recurrent Neural Network (RNN).',
-      implementation: 'Implemented and evaluated in Python.',
-      evaluation: 'Verified classification accuracy across MNIST test samples.',
-      githubUrl: 'https://github.com/MuhammadAqib1232',
-    },
-  },
+  // {
+  //   id: 'handwritten-digit-rnn',
+  //   title: 'Handwritten Digit Recognition',
+  //   category: 'ml',
+  //   categoryLabel: 'ML & DATA SCIENCE',
+  //   place: 'Academic Project',
+  //   placeType: 'academic',
+  //   metric: 'MNIST Dataset',
+  //   featured: false,
+  //   description:
+  //     'Designed and developed a custom Recurrent Neural Network (RNN) trained on the MNIST dataset using gradient descent and backpropagation to classify handwritten digits.',
+  //   tags: ['RNN', 'Deep Learning', 'MNIST', 'Backpropagation'],
+  //   details: {
+  //     overview: 'Custom sequence/neural classification model built to study weight optimization and loss minimization.',
+  //     problemStatement: 'Accurate handwritten digit classification while understanding low-level gradient descent and backpropagation mechanics.',
+  //     dataset: 'MNIST handwritten digits dataset.',
+  //     methodology: 'Trained and tested custom RNN architecture applying gradient descent and backpropagation for weight and bias updates.',
+  //     architecture: 'Custom Recurrent Neural Network (RNN).',
+  //     implementation: 'Implemented and evaluated in Python.',
+  //     evaluation: 'Verified classification accuracy across MNIST test samples.',
+  //     githubUrl: 'https://github.com/MuhammadAqib1232',
+  //   },
+  // },
   {
     id: 'llm-json-manipulator',
     title: 'LLM JSON Manipulator',
-    category: 'ml',
+    category: 'genai',
     categoryLabel: 'ML & DATA SCIENCE',
     place: 'Academic Project',
     placeType: 'academic',
     metric: 'Llama-3.2-1B + FastAPI',
     featured: false,
+    imageSrc: '/assets/projects/json-manipulator.png',
     description:
       'Built a Python script and FastAPI service using the Llama-3.2-1B model to tokenize prompt instructions, manipulate input JSON payloads, and return transformed JSON responses.',
     tags: ['Llama-3.2-1B', 'FastAPI', 'Prompt Engineering', 'JSON'],
@@ -253,6 +254,32 @@ export const PROJECTS = [
       implementation: 'Python + FastAPI API receiving JSON input and returning manipulated JSON output.',
       evaluation: 'Validated structured JSON output across test transformation prompts.',
       githubUrl: 'https://github.com/MuhammadAqib1232',
+    },
+  },
+  {
+    id: 'payables-ai-agent',
+    title: 'Custom Payables AI Agent & Agentic App (AI Agent Studio)',
+    category: 'genai',
+    categoryLabel: 'GENERATIVE AI · AGENT STUDIO',
+    place: 'Artistic Milliners',
+    placeType: 'employer',
+    metric: 'Agentic ERP Analytics',
+    featured: false,
+    imageSrc: '/assets/projects/payables-agent.png',
+    description:
+      'Designed and built a custom workflow agent and agentic payables dashboard in Oracle AI Agent Studio using Oracle REST APIs and BI Publisher—delivering paid/overdue metrics, supplier balances, monthly trends, and 15–90+ day aging.',
+    tags: ['Oracle AI Agent Studio', 'Oracle REST APIs', 'BI Publisher', 'Agentic App'],
+    details: {
+      overview:
+        'Custom enterprise Payables AI Agent and connected Agentic App built to replace Oracle Fusion’s seeded agent where business-specific payables insights were required.',
+      problemStatement:
+        'Oracle Fusion’s seeded payables agent did not cover business requirements for granular supplier balances, monthly paid vs. overdue trends, individual invoice inspection, and multi-bucket overdue aging.',
+      methodology:
+        'Analyzed full finance business requirements, engineered a custom multi-branch workflow agent in Oracle AI Agent Studio, and connected Oracle Fusion REST APIs and BI Publisher data reports to an interactive Agentic App.',
+      architecture: 'Oracle AI Agent Studio workflow agent + Oracle Fusion REST APIs + Oracle Fusion BI Publisher + Agentic Analytics UI.',
+      implementation:
+        'Implemented supplier-wise pending/paid/overdue queries, monthly trend breakdowns, invoice-level drilldowns, and aging buckets (1–15, 16–30, 31–60, 61–90, and Over 90 Days).',
+      evaluation: 'Delivered complete natural-language and visual payables intelligence tailored to enterprise finance workflows.',
     },
   },
   {
@@ -276,6 +303,34 @@ export const PROJECTS = [
       architecture: 'Flutter + Agora WebRTC client connected to a FastAPI backend.',
       implementation: 'Implemented: Flutter + Agora audio transport and FastAPI routing. Ongoing: OpenAI STT/TTS turn-taking optimization.',
       evaluation: 'Active development; audio transport verified.',
+    },
+  },
+  {
+    id: 'spotlight-qa-app',
+    title: 'Spotlight QA — National Media & AI Assistant App',
+    category: 'flutter',
+    categoryLabel: 'FLUTTER & MOBILE',
+    place: 'Freelance',
+    placeType: 'freelance',
+    metric: 'Media · Video · AI',
+    featured: false,
+    imageSrc: '/assets/projects/spotlight-qa.png',
+    description:
+      'Built a cross-platform mobile application celebrating Qatar’s 2030 Vision—featuring Qatar Youth Empowerment, School & Kidz Magazines, embedded video playback, live weather updates, lifestyle categories, and a floating AI assistant.',
+    tags: ['Flutter', 'Dart', 'AI Assistant', 'Video Streaming', 'Weather API'],
+    details: {
+      overview:
+        'Cross-platform national community, education, and media mobile application built for Spotlight QA to showcase stories across Qatar’s education, food, hospitality, arts, and sports sectors.',
+      problemStatement:
+        'Unifying editorial magazines (School Mag, Kidz Mag), multimedia video reels, live local weather, and multi-category discovery into a single responsive mobile experience with instant user assistance.',
+      methodology:
+        'Designed a clean multi-tab mobile navigation architecture pairing editorial feed cards, embedded media playback controls, live weather/date telemetry, and a persistent AI assistant chat widget.',
+      architecture:
+        'Flutter cross-platform mobile client with modular category views, custom video player controls, weather integration, and an interactive floating AI assistant overlay.',
+      implementation:
+        'Implemented the Home & Qatar Youth Empowerment landing experience, School Mag & Kidz Mag feeds, interactive video player (play/pause, ±10s seek, audio/fullscreen), 6-tab category navigation, and the floating AI assistant widget.',
+      evaluation:
+        'Delivered a responsive, production-ready mobile UI validated across editorial, video, and interactive assistant flows.',
     },
   },
   {
@@ -322,27 +377,27 @@ export const PROJECTS = [
       evaluation: 'Code-reviewed and integration-tested for stability and performance.',
     },
   },
-  {
-    id: 'al-mushaf-app',
-    title: 'Al Mushaf — Quranic Application',
-    category: 'flutter',
-    categoryLabel: 'FLUTTER & MOBILE',
-    place: 'NextxAi',
-    placeType: 'employer',
-    metric: 'Google Play MVP',
-    featured: false,
-    description:
-      'Independently designed and developed using BLoC state management, MVVM, Repository Pattern, Singleton services, reactive Streams, Python data scripts, and Google Play Console MVP testing.',
-    tags: ['Flutter', 'BLoC & MVVM', 'Repository Pattern', 'Google Play'],
-    details: {
-      overview: 'Full-featured Quranic mobile application developed independently at NextxAi.',
-      problemStatement: 'Managing dynamic themes, audio recitations, translations, and offline/online data cleanly at scale.',
-      methodology: 'Applied BLoC + MVVM + Repository + Singleton patterns and automated Quranic data collection with Python scripts.',
-      architecture: 'Flutter BLoC & MVVM architecture with reactive Streams.',
-      implementation: 'Built core services, collaborated on scalable database design, and deployed MVP on Google Play Console.',
-      evaluation: 'Completed internal and closed testing tracks on Google Play Console.',
-    },
-  },
+  // {
+  //   id: 'al-mushaf-app',
+  //   title: 'Al Mushaf — Quranic Application',
+  //   category: 'flutter',
+  //   categoryLabel: 'FLUTTER & MOBILE',
+  //   place: 'NextxAi',
+  //   placeType: 'employer',
+  //   metric: 'Google Play MVP',
+  //   featured: false,
+  //   description:
+  //     'Independently designed and developed using BLoC state management, MVVM, Repository Pattern, Singleton services, reactive Streams, Python data scripts, and Google Play Console MVP testing.',
+  //   tags: ['Flutter', 'BLoC & MVVM', 'Repository Pattern', 'Google Play'],
+  //   details: {
+  //     overview: 'Full-featured Quranic mobile application developed independently at NextxAi.',
+  //     problemStatement: 'Managing dynamic themes, audio recitations, translations, and offline/online data cleanly at scale.',
+  //     methodology: 'Applied BLoC + MVVM + Repository + Singleton patterns and automated Quranic data collection with Python scripts.',
+  //     architecture: 'Flutter BLoC & MVVM architecture with reactive Streams.',
+  //     implementation: 'Built core services, collaborated on scalable database design, and deployed MVP on Google Play Console.',
+  //     evaluation: 'Completed internal and closed testing tracks on Google Play Console.',
+  //   },
+  // },
   {
     id: 'doclink-app',
     title: 'Doclink — Telemedicine Mobile & Backend',
@@ -585,7 +640,7 @@ export const SKILL_CATEGORIES = [
   {
     code: 'A',
     title: 'AI & Machine Learning',
-    featured: true,
+    featured: false,
     skills: [
       'Deep Learning',
       'Machine Learning',

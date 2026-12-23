@@ -89,7 +89,7 @@ export default function App() {
             />
             <div className="brand-meta">
               <span className="brand-name">{PROFILE.name}</span>
-              <span className="brand-role">AI Engineer · ML &amp; Computer Vision</span>
+              <span className="brand-role">AI Engineer · Full Stack Engineer</span>
             </div>
           </a>
 
@@ -99,19 +99,6 @@ export default function App() {
             <li><a href="#research" onClick={() => viewMode !== 'main' && backToMain('#research')}>Research</a></li>
             <li><a href="#experience" onClick={() => viewMode !== 'main' && backToMain('#experience')}>Experience</a></li>
             <li><a href="#skills" onClick={() => viewMode !== 'main' && backToMain('#skills')}>Skills</a></li>
-            <li>
-              <a
-                href="#engineering"
-                onClick={(e) => {
-                  if (viewMode !== 'main') {
-                    e.preventDefault();
-                    backToMain('#engineering');
-                  }
-                }}
-              >
-                Flutter &amp; WordPress
-              </a>
-            </li>
             <li><a href="#contact" onClick={() => viewMode !== 'main' && backToMain('#contact')}>Contact</a></li>
           </ul>
 
@@ -147,14 +134,8 @@ export default function App() {
                   AI Engineer | <span>Machine Learning &amp; Computer Vision</span>
                 </h1>
                 <p className="hero-desc">
-                  Computer Science graduate specializing in Deep Learning, Computer Vision,
-                  Medical Imaging, Image Processing and Generative AI. Experienced in developing
-                  machine learning solutions, AI-powered applications and production-oriented
-                  intelligent systems.
-                </p>
-                <p className="hero-subdesc">
-                  Also experienced in software engineering, Flutter mobile development, backend
-                  systems and full-stack web development.
+                  Computer Science graduate specializing in Deep Learning, Computer Vision, Medical Imaging, Image Processing, and Generative AI. 
+                  With experience in software engineering, Flutter mobile development, backend systems, and full-stack web development, I build machine learning solutions and AI-powered applications for real-world problems.
                 </p>
 
                 <div className="hero-cta-row">
@@ -358,17 +339,21 @@ export default function App() {
             </div>
           </section>
 
-          {/* 5. PROFESSIONAL EXPERIENCE (AI & CV) */}
+          {/* 5. INDUSTRY EXPERIENCE */}
           <section className="section" id="experience">
             <div className="container">
               <div className="section-header">
                 <div>
-                  <div className="section-kicker">04 / Industry &amp; Research Experience</div>
-                  <h2 className="section-title">Professional Experience</h2>
+                  <div className="section-kicker">04 / Industry Experience</div>
+                  <h2 className="section-title">Industry Experience</h2>
                 </div>
-                <p className="section-subtitle">
-                  Applied AI engineering, enterprise automation, and computer vision model development.
-                </p>
+                <button
+                  type="button"
+                  className="btn-outline-dark"
+                  onClick={openFlutterWpView}
+                >
+                  Open Shareable Flutter &amp; WordPress Page →
+                </button>
               </div>
 
               <div className="exp-grid">
@@ -401,75 +386,76 @@ export default function App() {
                     <li>Researched, quantized, and optimized Gemma-3B for on-device iOS food calorie estimation.</li>
                   </ul>
                 </div>
+
+                <div className="exp-card">
+                  <div className="exp-top">
+                    <div>
+                      <div className="exp-role">Junior Flutter Developer</div>
+                      <div className="exp-company">VativeApps</div>
+                    </div>
+                    <span className="exp-date">Mar 2025 – Sep 2025</span>
+                  </div>
+                  <ul className="exp-list">
+                    <li>Developed cross-platform social and live-streaming Flutter apps (Reelvybe, LOL — Short Video) using MVC architecture.</li>
+                    <li>Integrated real-time WebSockets, Agora Video SDK for live streaming and video/voice calls, and interactive chat.</li>
+                    <li>Conducted integration testing, code reviews, and performance optimization across Android and iOS.</li>
+                  </ul>
+                </div>
+
+                <div className="exp-card cyan-border">
+                  <div className="exp-top">
+                    <div>
+                      <div className="exp-role">Flutter Developer</div>
+                      <div className="exp-company">NextxAi</div>
+                    </div>
+                    <span className="exp-date">Nov 2024 – Mar 2025</span>
+                  </div>
+                  <ul className="exp-list">
+                    <li>Independently architected and built Al Mushaf using BLoC, MVVM, Repository Pattern, and Singleton services.</li>
+                    <li>Automated Quranic data workflows with Python scripts and integrated scalable Firebase/backend services.</li>
+                    <li>Managed Google Play Console internal and closed testing tracks for MVP release.</li>
+                  </ul>
+                </div>
+
+                <div className="exp-card">
+                  <div className="exp-top">
+                    <div>
+                      <div className="exp-role">Mobile App Developer (Flutter &amp; Laravel)</div>
+                      <div className="exp-company">SoftThrive</div>
+                    </div>
+                    <span className="exp-date">Sep 2023 – Mar 2024</span>
+                  </div>
+                  <ul className="exp-list">
+                    <li>Built the Doclink telemedicine app (Android &amp; iOS) with real-time doctor-patient matching, Agora video calls, and Firebase chat.</li>
+                    <li>Developed the Doclink admin panel and relational database using Laravel (PHP) with a jQuery frontend.</li>
+                    <li>Integrated the Paystack payment gateway for secure online consultation transactions.</li>
+                  </ul>
+                </div>
+
+                <div className="exp-card cyan-border">
+                  <div className="exp-top">
+                    <div>
+                      <div className="exp-role">Full-Stack Web, WordPress &amp; Mobile Developer</div>
+                      <div className="exp-company">Freelance</div>
+                    </div>
+                    <span className="exp-date">2023 – Present</span>
+                  </div>
+                  <ul className="exp-list">
+                    <li>Delivered custom WordPress &amp; API solutions including US USPTO Trademark API (Trademark Hornet), Houzez/Elementor (MB Homes), and SEO/estimation (Comet Estimating).</li>
+                    <li>Built cross-platform mobile apps including Spotlight QA (Qatar 2030 media &amp; AI assistant) and optimized Firebase messaging for Mon Ami (40% faster delivery).</li>
+                    <li>Engineered REST APIs, relational databases, and responsive client interfaces end to end.</li>
+                  </ul>
+                </div>
               </div>
             </div>
           </section>
 
-          {/* 6. ADDITIONAL SOFTWARE ENGINEERING EXPERIENCE */}
-          <section className="section section-white" id="engineering">
-            <div className="container">
-              <div className="section-header">
-                <div>
-                  <div className="section-kicker">05 / Supporting Background</div>
-                  <h2 className="section-title">Additional Software Engineering Experience</h2>
-                </div>
-                <button
-                  type="button"
-                  className="btn-outline-dark"
-                  onClick={openFlutterWpView}
-                >
-                  Open Shareable Flutter &amp; WordPress Page →
-                </button>
-              </div>
-
-              <div className="secondary-exp-grid">
-                <div className="secondary-panel">
-                  <h3>
-                    Flutter &amp; Mobile Development
-                    <span className="secondary-badge">2023 – 2025</span>
-                  </h3>
-                  <div className="mini-item">
-                    <div className="mini-title">VativeApps — Junior Flutter Developer (Mar 2025 – Sep 2025)</div>
-                    <div className="mini-desc">Cross-platform Flutter apps (Reelvybe, LOL), MVC architecture, WebSockets, and Agora Video SDK real-time communication.</div>
-                  </div>
-                  <div className="mini-item">
-                    <div className="mini-title">NextxAi — Flutter Developer (Nov 2024 – Mar 2025)</div>
-                    <div className="mini-desc">Built Al Mushaf independently using BLoC, MVVM, Repository Pattern, Firebase/backend integration, and Google Play MVP release.</div>
-                  </div>
-                  <div className="mini-item">
-                    <div className="mini-title">SoftThrive — Mobile App Developer (Sep 2023 – Mar 2024)</div>
-                    <div className="mini-desc">Doclink cross-platform Flutter app with Agora video consultations, Firebase real-time messaging, and API integration.</div>
-                  </div>
-                </div>
-
-                <div className="secondary-panel">
-                  <h3>
-                    Backend &amp; Web Development
-                    <span className="secondary-badge">Full-Stack &amp; Freelance</span>
-                  </h3>
-                  <div className="mini-item">
-                    <div className="mini-title">Laravel, PHP &amp; REST APIs</div>
-                    <div className="mini-desc">Admin panels, relational databases, Paystack payment gateway (Doclink), and custom PHP API integrations.</div>
-                  </div>
-                  <div className="mini-item">
-                    <div className="mini-title">WordPress Customization &amp; Third-Party APIs</div>
-                    <div className="mini-desc">US USPTO Trademark API integration (Trademark Hornet), Houzez &amp; Elementor customization (MB Homes), Contact Form 7 &amp; SEO (Comet Estimating).</div>
-                  </div>
-                  <div className="mini-item">
-                    <div className="mini-title">React &amp; Cross-Platform Web/Mobile</div>
-                    <div className="mini-desc">React frontends for AI/RAG applications, WordPress-to-mobile conversion (Spotlight Qa), and Firebase latency optimization (Mon Ami).</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </section>
-
-          {/* 7. TECHNICAL SKILLS (NO PERCENTAGE BARS) */}
+          {/* 6. TECHNICAL SKILLS (NO PERCENTAGE BARS) */}
           <section className="section section-dark" id="skills">
             <div className="container">
               <div className="section-header">
                 <div>
-                  <div className="section-kicker">06 / Technical Capabilities</div>
+                  <div className="section-kicker">05 / Technical Capabilities</div>
                   <h2 className="section-title">Technical Skills</h2>
                 </div>
                 <p className="section-subtitle">
@@ -518,12 +504,12 @@ export default function App() {
             </div>
           </section>
 
-          {/* 8. EDUCATION & CERTIFICATIONS */}
+          {/* 7. EDUCATION & CERTIFICATIONS */}
           <section className="section section-white" id="education">
             <div className="container">
               <div className="section-header">
                 <div>
-                  <div className="section-kicker">07 / Academic Background</div>
+                  <div className="section-kicker">06 / Academic Background</div>
                   <h2 className="section-title">Education &amp; Certifications</h2>
                 </div>
               </div>
@@ -555,10 +541,8 @@ export default function App() {
                 <div>
                   <h2>Let&apos;s Build Something Intelligent</h2>
                   <p>
-                    Open to international Master&apos;s and research scholarship opportunities,
-                    remote AI/ML and Data Science roles, computer vision projects, and selected
-                    Flutter and WordPress collaborations.
-                  </p>
+                    Open to collaborating on innovative AI/ML solutions, research-driven projects, and production-ready intelligent systems. 
+                    Also interested in building impactful applications through software engineering, Flutter, and web development.                  </p>
                   <div style={{ marginTop: '20px' }}>
                     <a href={PROFILE.cvUrl} download className="btn btn-primary">
                       Download CV (PDF)
