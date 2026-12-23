@@ -182,9 +182,6 @@ export default function App() {
                   <div className="section-kicker">01 / Portfolio</div>
                   <h2 className="section-title">Selected Projects</h2>
                 </div>
-                <p className="section-subtitle">
-                  Six core AI, Computer Vision, and Machine Learning projects featured below. Filter by domain or expand the full archive; click any card for architecture and evaluation details.
-                </p>
               </div>
 
               <div className="filter-bar">
@@ -284,9 +281,6 @@ export default function App() {
                   <div className="section-kicker">02 / Academic Direction</div>
                   <h2 className="section-title">Research Interests</h2>
                 </div>
-                <p className="section-subtitle">
-                  Research directions I am actively pursuing for Master&apos;s and scholarship study in AI, Computer Vision, and Medical Imaging.
-                </p>
               </div>
 
               <div className="research-grid">
@@ -312,9 +306,6 @@ export default function App() {
                   <div className="section-kicker">03 / Methodologies &amp; Studies</div>
                   <h2 className="section-title">Research &amp; Academic Work</h2>
                 </div>
-                <p className="section-subtitle">
-                  Academic machine learning and computer vision investigations supporting graduate research readiness.
-                </p>
               </div>
 
               <div className="academic-grid">
@@ -347,13 +338,6 @@ export default function App() {
                   <div className="section-kicker">04 / Industry Experience</div>
                   <h2 className="section-title">Industry Experience</h2>
                 </div>
-                <button
-                  type="button"
-                  className="btn-outline-dark"
-                  onClick={openFlutterWpView}
-                >
-                  Open Shareable Flutter &amp; WordPress Page →
-                </button>
               </div>
 
               <div className="exp-grid">
@@ -458,9 +442,6 @@ export default function App() {
                   <div className="section-kicker">05 / Technical Capabilities</div>
                   <h2 className="section-title">Technical Skills</h2>
                 </div>
-                <p className="section-subtitle">
-                  Organized across five domains, with AI, Machine Learning, and Computer Vision as my primary specialization.
-                </p>
               </div>
 
               {SKILL_CATEGORIES.filter((c) => c.featured).map((cat) => (
